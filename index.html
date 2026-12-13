@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522">
+  <title>SoundApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <span class="eyebrow">SOUNDAPP</span>
+      <h1>Sunete rapide</h1>
+      <p>Alege un buton pentru a reda sunetul.</p>
+    </header>
+
+    <section class="sound-grid" aria-label="Butoane pentru redarea sunetelor">
+      <button class="sound-button" type="button" data-sound="Clock">
+        <span class="icon" aria-hidden="true">◷</span>
+        <span class="name">Clock</span>
+        <span class="hint">Redă sunetul</span>
+      </button>
+
+      <button class="sound-button" type="button" data-sound="Insta">
+        <span class="icon" aria-hidden="true">◎</span>
+        <span class="name">Insta</span>
+        <span class="hint">Redă sunetul</span>
+      </button>
+
+      <button class="sound-button" type="button" data-sound="Knock">
+        <span class="icon" aria-hidden="true">✊</span>
+        <span class="name">Knock</span>
+        <span class="hint">Redă sunetul</span>
+      </button>
+
+      <button class="sound-button" type="button" data-sound="Like">
+        <span class="icon" aria-hidden="true">♡</span>
+        <span class="name">Like</span>
+        <span class="hint">Redă sunetul</span>
+      </button>
+
+      <button class="sound-button" type="button" data-sound="Whatsapp">
+        <span class="icon" aria-hidden="true">◉</span>
+        <span class="name">Whatsapp</span>
+        <span class="hint">Redă sunetul</span>
+      </button>
+    </section>
+
+    <div class="status" role="status" aria-live="polite">
+      <span class="status-light"></span>
+      <span id="statusText">Pregătit</span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
